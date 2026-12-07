@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Cek Status Pengajuan Surat - SIFAKULTAS')
+@section('title', 'Cek Status Pengajuan Surat - FAKULTAS')
 
 @section('content')
 <div class="container py-5" style="max-width: 860px;">
