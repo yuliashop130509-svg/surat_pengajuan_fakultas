@@ -52,15 +52,22 @@
         <div class="card-header bg-white py-3 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
             <span class="fw-bold text-gold"><i class="bi bi-inbox-fill me-1"></i> Daftar Pengajuan Surat Mahasiswa</span>
 
-            <form method="GET" action="{{ route('admin.dashboard') }}" class="d-flex gap-2">
-                <select name="status" class="form-select form-select-sm" onchange="this.form.submit()">
-                    <option value="">Semua Status</option>
-                    <option value="Menunggu" {{ request('status') == 'Menunggu' ? 'selected' : '' }}>Menunggu</option>
-                    <option value="Disetujui" {{ request('status') == 'Disetujui' ? 'selected' : '' }}>Disetujui</option>
-                    <option value="Ditolak" {{ request('status') == 'Ditolak' ? 'selected' : '' }}>Ditolak</option>
-                </select>
-            </form>
-        </div>
+           <form method="GET" action="{{ route('admin.dashboard') }}" class="d-flex gap-2">
+    <select name="fakultas" class="form-select form-select-sm" onchange="this.form.submit()">
+        <option value="">Semua Fakultas</option>
+        <option value="Fakultas Ilmu Pendidikan (FIP)" {{ request('fakultas') == 'Fakultas Ilmu Pendidikan (FIP)' ? 'selected' : '' }}>FIP</option>
+        <option value="Fakultas Pendidikan Bahasa (FPB)" {{ request('fakultas') == 'Fakultas Pendidikan Bahasa (FPB)' ? 'selected' : '' }}>FPB</option>
+        <option value="Fakultas Pendidikan Matematika dan Sains (FPMS)" {{ request('fakultas') == 'Fakultas Pendidikan Matematika dan Sains (FPMS)' ? 'selected' : '' }}>FPMS</option>
+        <option value="Fakultas Pendidikan Ekonomi dan Bisnis (FPEB)" {{ request('fakultas') == 'Fakultas Pendidikan Ekonomi dan Bisnis (FPEB)' ? 'selected' : '' }}>FPEB</option>
+    </select>
+
+    <select name="status" class="form-select form-select-sm" onchange="this.form.submit()">
+        <option value="">Semua Status</option>
+        <option value="Menunggu" {{ request('status') == 'Menunggu' ? 'selected' : '' }}>Menunggu</option>
+        <option value="Disetujui" {{ request('status') == 'Disetujui' ? 'selected' : '' }}>Disetujui</option>
+        <option value="Ditolak" {{ request('status') == 'Ditolak' ? 'selected' : '' }}>Ditolak</option>
+    </select>
+</form>
 
         <div class="card-body p-0 table-responsive">
             <table class="table table-sifakultas mb-0">

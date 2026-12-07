@@ -81,12 +81,11 @@
         <button onclick="window.print()" class="btn-gold">Cetak / Simpan sebagai PDF</button>
     </div>
 
-    <div class="kertas-a4">
-        <div class="kop-surat">
-            <h3>KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI</h3>
-            <h2>{{ $data->fakultas_tujuan ?? 'FAKULTAS ILMU KOMPUTER DAN TEKNOLOGI' }}</h2>
-            <p>Jl. Akademika No. 123, Gedung Rektorat Lt. 2 | Email: akademik@fakultas.ac.id</p>
-        </div>
+    <div class="kop-surat">
+    <h3>INSTITUT KEGURUAN DAN ILMU PENDIDIKAN (IKIP) SILIWANGI</h3>
+    <h2>{{ $data->fakultas_tujuan ?? 'FAKULTAS ILMU PENDIDIKAN' }}</h2>
+    <p>Jl. Terusan Jenderal Sudirman, Cimahi | Email: akademik@ikipsiliwangi.ac.id</p>
+</div>
 
         <div class="judul-surat">
             <h4>{{ $data->jenis_surat }}</h4>

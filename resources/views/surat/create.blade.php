@@ -70,7 +70,7 @@
                 <p class="text-muted small mb-2">Pengajuan akan diarahkan ke staf akademik fakultas yang dipilih.</p>
                 <select name="fakultas_tujuan" class="form-select" required>
                     <option value="">-- Pilih Fakultas Tujuan --</option>
-                    @foreach (['Fakultas Ilmu Komputer', 'Fakultas Ekonomi dan Bisnis', 'Fakultas Teknik', 'Fakultas Ilmu Pendidikan', 'Fakultas Bahasa'] as $fak)
+                    @foreach (['Fakultas Ilmu Pendidikan (FIP)', 'Fakultas Pendidikan Bahasa (FPB)', 'Fakultas Pendidikan Dasar dan Matematika (FPDM)'] as $fak)
                         <option value="{{ $fak }}" {{ old('fakultas_tujuan') == $fak ? 'selected' : '' }}>{{ $fak }}</option>
                     @endforeach
                 </select>
