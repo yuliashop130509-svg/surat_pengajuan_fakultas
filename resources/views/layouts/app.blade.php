@@ -26,31 +26,32 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navbarMain">
-                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Beranda</a>
-                    </li>
-                    
-                    <li class="nav-item">
-                        <a class="nav-link {{ request()->routeIs('surat.cek') ? 'active' : '' }}" href="{{ route('surat.cek') }}">Cek Status Surat</a>
-                    </li>
+                <<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+    @guest
+        <li class="nav-item">
+            <a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Beranda</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link {{ request()->routeIs('surat.cek') ? 'active' : '' }}" href="{{ route('surat.cek') }}">Cek Status Surat</a>
+        </li>
+    @endguest
 
-                    @auth
-                        <li class="nav-item">
-                            <a class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}" href="{{ route('admin.dashboard') }}">
-                                Dashboard Admin
-                            </a>
-                        </li>
-                        <li class="nav-item ms-lg-2">
-                            <form action="{{ route('logout') }}" method="POST" class="d-inline">
-                                @csrf
-                                <button type="submit" class="btn btn-outline-gold btn-sm">
-                                    <i class="bi bi-box-arrow-right me-1"></i>Logout
-                                </button>
-                            </form>
-                        </li>
-                    @endauth
-                </ul>
+    @auth
+        <li class="nav-item">
+            <a class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}" href="{{ route('admin.dashboard') }}">
+                Dashboard Admin
+            </a>
+        </li>
+        <li class="nav-item ms-lg-2">
+            <form action="{{ route('logout') }}" method="POST" class="d-inline">
+                @csrf
+                <button type="submit" class="btn btn-outline-gold btn-sm">
+                    <i class="bi bi-box-arrow-right me-1"></i>Logout
+                </button>
+            </form>
+        </li>
+    @endauth
+</ul>
             </div>
         </div>
     </nav>
