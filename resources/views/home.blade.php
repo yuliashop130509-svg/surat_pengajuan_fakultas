@@ -18,9 +18,7 @@
                         Mahasiswa dapat langsung mengisi formulir pengajuan surat tanpa perlu membuat akun atau login, lalu memantau status dan mengunduh PDF secara mandiri.
                     </p>
                     <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="{{ route('surat.create') }}" class="btn btn-hero-light">
-                            <i class="bi bi-file-earmark-plus me-2"></i>Ajukan Surat Sekarang
-                        </a>
+                      
                         <a href="{{ route('surat.cek') }}" class="btn btn-outline-light px-4 py-3 fw-semibold rounded-3">
                             <i class="bi bi-search me-2"></i>Cek Status & Unduh PDF
                         </a>

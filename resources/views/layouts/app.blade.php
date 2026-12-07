@@ -16,7 +16,7 @@
             <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="{{ route('home') }}">
                 <span class="brand-badge">SF</span>
                 <div>
-                    <div class="fw-bold text-dark lh-1" style="font-size: 1.15rem;">SIFAKULTAS</div>
+                    <div class="fw-bold text-dark lh-1" style="font-size: 1.15rem;">FAKULTAS</div>
                     <small class="text-muted" style="font-size: 0.72rem;">Sistem Layanan Surat Fakultas</small>
                 </div>
             </a>
@@ -30,9 +30,7 @@
                     <li class="nav-item">
                         <a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Beranda</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link {{ request()->routeIs('surat.create') ? 'active' : '' }}" href="{{ route('surat.create') }}">Ajukan Surat</a>
-                    </li>
+                    
                     <li class="nav-item">
                         <a class="nav-link {{ request()->routeIs('surat.cek') ? 'active' : '' }}" href="{{ route('surat.cek') }}">Cek Status Surat</a>
                     </li>
