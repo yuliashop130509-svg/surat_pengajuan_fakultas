@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'SIFAKULTAS - Layanan Surat Akademik')</title>
+    <title>@yield('title', 'FAKULTAS - Layanan Surat Akademik')</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="{{ asset('css/sifakultas.css') }}" rel="stylesheet">
@@ -63,11 +63,11 @@
     <footer class="footer-sifakultas py-4 mt-5">
         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
             <div>
-                <span class="fw-bold text-white">SIFAKULTAS</span>
+                <span class="fw-bold text-white">FAKULTAS</span>
                 <span class="small ms-2">&copy; {{ date('Y') }} Sistem Informasi Layanan Akademik Fakultas</span>
             </div>
             <div class="small">
-                Layanan Surat Mahasiswa Tanpa Login &bull; Panel Khusus Admin
+                Layanan Surat Mahasiswa Tanpa Login 
             </div>
         </div>
     </footer>
