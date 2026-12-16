@@ -14,8 +14,9 @@ Route::get('/cek-status', [PengajuanSuratController::class, 'cekStatus'])->name(
 Route::get('/surat/{id}/cetak', [PengajuanSuratController::class, 'cetak'])->name('surat.cetak');
 
 // Autentikasi Khusus Admin
-Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
-Route::post('/login', [AuthController::class, 'login'])->name('login.post');
+// Autentikasi Khusus Pengelola (URL: http://127.0.0.1:8000/pengelola)
+Route::get('/pengelola', [AuthController::class, 'showLogin'])->name('login');
+Route::post('/pengelola', [AuthController::class, 'login'])->name('login.post');
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
 // Dashboard Admin Akademik
